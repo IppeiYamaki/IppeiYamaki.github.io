@@ -595,6 +595,36 @@ return query.CommittedStatus() == COMMITTED_TRIANGLE_HIT ? 0.0f : 1.0f; // 当�
             <img src="../images/work01/sky-night.jpg" alt="同じ場面の夜。星空に月が出て、山の影の手前で、たき火だけが桜の下を照らしている" width="1280" height="720" loading="lazy">
             <figcaption>同じカメラの夜。星と月</figcaption>
           </figure>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/sky-haze-off.jpg" alt="霞を切った場面。遠くの山がくっきり濃い色で見える" width="1280" height="720" loading="lazy">
+              <figcaption>霞なし</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/sky-haze-on.jpg" alt="同じ場面に霞を掛けたもの。遠くの山ほど青白く淡くなる" width="1280" height="720" loading="lazy">
+              <figcaption>霞あり。遠くの山ほど空の色に溶ける</figcaption>
+            </figure>
+          </div>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/sky-clouds-none.jpg" alt="雲の無い青空の下の草地と山並み" width="1280" height="720" loading="lazy">
+              <figcaption>雲なし</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/sky-clouds-thick.jpg" alt="同じ場面で、空が厚い雲で白く覆われたもの" width="1280" height="720" loading="lazy">
+              <figcaption>厚い雲</figcaption>
+            </figure>
+          </div>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/sky-cloud-shadow-off.jpg" alt="森に囲まれた草地を見下ろした場面。地面は一様に明るい" width="1280" height="720" loading="lazy">
+              <figcaption>雲の影なし</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/sky-cloud-shadow-on.jpg" alt="同じ場面で、草地と森に雲の影が落ち、明るい所と暗い所の境が見える" width="1280" height="720" loading="lazy">
+              <figcaption>雲の影あり。地面に雲の影が落ちる</figcaption>
+            </figure>
+          </div>
         </div>
 
         <div class="feature" id="many-lights">
@@ -605,6 +635,20 @@ return query.CommittedStatus() == COMMITTED_TRIANGLE_HIT ? 0.0f : 1.0f; // 当�
             <li>画素は自分の箱の光だけを計算する</li>
             <li>光の数、届く範囲、動きを変えて試す見本の Component を作った</li>
           </ul>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/lights-0.jpg" alt="柱の立ち並ぶ暗い部屋。光が無く、柱がかすかに見えるだけ" width="1280" height="720" loading="lazy">
+              <figcaption>点光源 0 個</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/lights-4096.jpg" alt="同じ部屋の床に色とりどりの小さな光が無数に灯り、柱を照らしている" width="1280" height="720" loading="lazy">
+              <figcaption>同じカメラで 4,096 個</figcaption>
+            </figure>
+          </div>
+          <figure class="figure medium">
+            <img src="../images/work01/lights-top.jpg" alt="4,096 個の色とりどりの点光源が床一面に散らばった部屋を、斜め上から見下ろしたところ" width="1280" height="720" loading="lazy">
+            <figcaption>4,096 個の光を見下ろしたところ</figcaption>
+          </figure>
         </div>
 
         <div class="feature" id="gpu-particles">
@@ -623,6 +667,16 @@ return query.CommittedStatus() == COMMITTED_TRIANGLE_HIT ? 0.0f : 1.0f; // 当�
             <figure class="figure">
               <img src="../images/work01/sakura-night.jpg" alt="夜に桜の木を下から見上げた場面。枝と花が、たき火の明かりで橙色に照らされている" width="1280" height="720" loading="lazy">
               <figcaption>たき火の明かりに照らされた桜を見上げたところ</figcaption>
+            </figure>
+          </div>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/fire-off.jpg" alt="夜の地面に、石で囲んだ薪と丸太と岩が暗く沈んでいる場面" width="1280" height="720" loading="lazy">
+              <figcaption>火なし</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/fire-on.jpg" alt="同じ場面で薪に火が付き、炎と煙が上がり、周りの丸太と岩と地面が橙色に照らされている" width="1280" height="720" loading="lazy">
+              <figcaption>同じカメラで火あり。火の熱から作った光が周りを照らす</figcaption>
             </figure>
           </div>
         </div>
@@ -748,6 +802,26 @@ return query.CommittedStatus() == COMMITTED_TRIANGLE_HIT ? 0.0f : 1.0f; // 当�
             <li>描いた場面の色を写し取り、屈折と水際の色に使う</li>
             <li>滝の水の幕と、滝つぼのしぶきと霧を描く</li>
           </ul>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/water-off.jpg" alt="岩の崖の切れ目から下流へ続く、石の川床が彫られた地形。水は無い" width="1280" height="720" loading="lazy">
+              <figcaption>水なし。地形に彫った川と滝の形</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/water-on.jpg" alt="同じ場面で、崖から白い滝が落ち、川床に波立つ水が流れている" width="1280" height="720" loading="lazy">
+              <figcaption>同じカメラで水あり</figcaption>
+            </figure>
+          </div>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/water-refraction.jpg" alt="水際に寄って見た滝つぼ。水面の下の岩がゆがんで透けて見える" width="1280" height="720" loading="lazy">
+              <figcaption>水際に寄ると、水の下がゆがんで透ける</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/water-spray.jpg" alt="滝と滝つぼを見下ろした場面。滝が落ちる所に白いしぶきと霧が立つ" width="1280" height="720" loading="lazy">
+              <figcaption>滝つぼのしぶきと霧</figcaption>
+            </figure>
+          </div>
         </div>
 
         <div class="feature" id="wetness">
@@ -758,6 +832,20 @@ return query.CommittedStatus() == COMMITTED_TRIANGLE_HIT ? 0.0f : 1.0f; // 当�
             <li>頂点ごとの水の流れを計算シェーダーで進め、面を伝う筋と水滴を描く。下の縁からは滴が落ちる</li>
             <li>地形の層にも、濡れと雪の白さが付く</li>
           </ul>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/wet-dry.jpg" alt="石の台の上に、赤い球、木の丸太、白い岩、金属の輪、明るい球が並ぶ。どれも乾いている" width="1280" height="720" loading="lazy">
+              <figcaption>乾いた状態</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/wet-wet.jpg" alt="同じ物が濡れた状態。色が少し暗くなり、つやと照り返しが強くなり、台に水が張っている" width="1280" height="720" loading="lazy">
+              <figcaption>同じカメラで濡れた状態。暗くなり、つやが出る</figcaption>
+            </figure>
+          </div>
+          <figure class="figure medium">
+            <img src="../images/work01/wet-rain.jpg" alt="雨の中の白い岩と金属の輪の寄り。面に水の筋が付き、輪の下の縁から滴が落ちて跳ねている" width="1280" height="720" loading="lazy">
+            <figcaption>雨の中。面を伝う筋と、下の縁から落ちる滴</figcaption>
+          </figure>
         </div>
 
         <div class="feature" id="weather">
@@ -769,6 +857,26 @@ return query.CommittedStatus() == COMMITTED_TRIANGLE_HIT ? 0.0f : 1.0f; // 当�
             <li>雷: 場面が光り、稲妻の帯を描く</li>
             <li>火の明かりと火の粉を置く Component</li>
           </ul>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/weather-rain.jpg" alt="木と小屋のある草地に、雨の筋が降っている場面" width="1280" height="720" loading="lazy">
+              <figcaption>雨</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/weather-snow.jpg" alt="同じ場面に、白い雪の粒が舞い落ちている" width="1280" height="720" loading="lazy">
+              <figcaption>同じカメラで雪</figcaption>
+            </figure>
+          </div>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/weather-fog.jpg" alt="同じ場面が濃い霧に包まれ、奥の木ほど白くかすんでいる" width="1280" height="720" loading="lazy">
+              <figcaption>同じカメラで霧</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/weather-thunder.jpg" alt="雨の降る草原を引きで見た場面。空から稲妻が落ち、辺りが青白く光っている" width="1280" height="720" loading="lazy">
+              <figcaption>雷。稲妻の帯と、光る空</figcaption>
+            </figure>
+          </div>
         </div>
 
         <div class="feature" id="rocks">

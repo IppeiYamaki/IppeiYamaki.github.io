@@ -378,6 +378,16 @@
             <li>腕の押し出し: 頂点から胴のカプセルと胸の球を作り、移した動きで腕が胴に食い込むときは、上腕を回して逃がす（最大 45 度）</li>
             <li>慣性化: 動きを切り替えるとき、前の動きとの差と速さを、決めた秒数で 0 へ減らしながらつなぐ</li>
           </ul>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/arm-push-off.jpg" alt="VRoid のキャラクターの上半身。胸の前で組んだ両腕の袖が胴にめり込んでいる" width="640" height="800" loading="lazy">
+              <figcaption>腕の押し出しなし。腕が胴に食い込む</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/arm-push-on.jpg" alt="同じ姿勢で腕の押し出しを入れたもの。両腕が胴の外へ開き、手が腰の前に来ている" width="640" height="800" loading="lazy">
+              <figcaption>同じ姿勢で押し出しあり。上腕を回して胴の外へ逃がす</figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </section>
@@ -633,6 +643,20 @@ return query.CommittedStatus() == COMMITTED_TRIANGLE_HIT ? 0.0f : 1.0f; // 当�
               <figcaption>雲の影あり。地面に雲の影が落ちる</figcaption>
             </figure>
           </div>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/cloud-2d.jpg" alt="森の上の青空に、薄く平たい白い雲が流れている" width="1280" height="720" loading="lazy">
+              <figcaption>1 枚の層の雲</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/cloud-cumulus.jpg" alt="同じ場面で、空一面に厚みと陰のある積雲が浮かんでいる" width="1280" height="720" loading="lazy">
+              <figcaption>同じカメラで体積の雲（積雲）</figcaption>
+            </figure>
+          </div>
+          <figure class="figure medium">
+            <img src="../images/work01/cloud-storm.jpg" alt="同じ場面で、森の向こうに大きく盛り上がった積乱雲がそびえている" width="1280" height="720" loading="lazy">
+            <figcaption>体積の雲（積乱雲）</figcaption>
+          </figure>
         </div>
 
         <div class="feature" id="many-lights">
@@ -672,6 +696,16 @@ return query.CommittedStatus() == COMMITTED_TRIANGLE_HIT ? 0.0f : 1.0f; // 当�
             <li>1 フレームに 1 サンプルずつ足して平均し、既定で 1,024 サンプルまで溜める。カメラ、光、空、場面が変わると溜め直す</li>
             <li>答えの決まった試験の場面（白い炉と、発光する積分球）で、解析解とのずれが 0.14% 以内になることを確かめた</li>
           </ul>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/pt-room-raster.jpg" alt="赤と緑の壁の箱の部屋。天井の光の下に白い箱が 2 つと金属の球があり、箱の影の側は真っ黒に沈んでいる" width="800" height="800" loading="lazy">
+              <figcaption>ふつうの描画</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/pt-room-pathtrace.jpg" alt="同じ部屋をパストレースで描いたもの。影の側も跳ね返った光で明るく、壁の赤と緑が箱と床に映り、金属の球に部屋が映り込んでいる" width="800" height="800" loading="lazy">
+              <figcaption>同じカメラのパストレース（1,024 サンプル）。跳ね返った光で影が明るくなり、壁の色が箱に移る</figcaption>
+            </figure>
+          </div>
         </div>
 
         <div class="feature" id="gpu-particles">

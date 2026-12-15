@@ -804,6 +804,16 @@ return query.CommittedStatus() == COMMITTED_TRIANGLE_HIT ? 0.0f : 1.0f; // 当�
             <li>前のフレームの行列と骨は、TAA の視点があるフレームだけ集める</li>
             <li>確かめ用の場面: 細い柱と棒、動く物、骨で動く人形、粒を並べ、キーで MSAA・TAA・なしを切り替える</li>
           </ul>
+          <div class="compare">
+            <figure class="figure">
+              <img src="../images/work01/taa-none.jpg" alt="白い壁の前に黒い縦の柱と斜めの棒が交わる所を拡大したもの。斜めの棒の縁が階段のようにギザギザで、縦の柱の縁も途切れている" width="960" height="540" loading="lazy">
+              <figcaption>アンチエイリアスなし（3 倍に拡大）</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="../images/work01/taa-taa.jpg" alt="同じ所を TAA で描いたもの。斜めの棒の縁が壁の色になじんでなめらかになり、縦の柱もまっすぐつながっている" width="960" height="540" loading="lazy">
+              <figcaption>TAA（3 倍に拡大）</figcaption>
+            </figure>
+          </div>
         </div>
         <div class="feature" id="from-dx11">
           <h3>DirectX11 版から移した描画</h3>
